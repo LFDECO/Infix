@@ -1,0 +1,7 @@
+{
+  "provider": "mock",
+  "model_name": "mock-model-v1",
+  "temperature": 0.2,
+  "knowledge_base_path": "data/knowledge_base.json",
+  "max_memory_turns": 6
+}

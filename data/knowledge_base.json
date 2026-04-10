@@ -1,0 +1,44 @@
+[
+  {
+    "id": "doc-1",
+    "title": "Pricing & Features",
+    "content": "Basic Plan (Starter tier): $29/month, 10 videos/month, 720p quality. Pro Plan (Premium tier): $79/month, unlimited videos, 4K output, AI captions/subtitles.",
+    "tags": [
+      "pricing",
+      "price",
+      "cost",
+      "subscription",
+      "plans",
+      "packages",
+      "tiers",
+      "basic",
+      "starter",
+      "pro",
+      "premium",
+      "videos",
+      "captions",
+      "subtitles",
+      "4k",
+      "720p"
+    ]
+  },
+  {
+    "id": "doc-2",
+    "title": "Policies",
+    "content": "Refund policy: no refunds (money-back/reimbursement) after 7 days. Customer support/help is 24/7 only for Pro (Premium) users.",
+    "tags": [
+      "policy",
+      "policies",
+      "terms",
+      "refund",
+      "moneyback",
+      "reimbursement",
+      "support",
+      "help",
+      "assistance",
+      "pro",
+      "premium",
+      "24/7"
+    ]
+  }
+]
